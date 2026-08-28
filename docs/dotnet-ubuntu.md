@@ -1,4 +1,4 @@
-# Ubuntu .NET Core Versions
+# .NET Core Versions UBUNTU
 
 .NET has changed the recommended install methods for Ubuntu from 2404.
 
